@@ -1,4 +1,3 @@
-
 @extends('layouts.app')
 
 @section('title', 'Products - Product Store')
@@ -14,6 +13,12 @@
         <p class="text-gray-500 mt-2">
             Explore our collection of products.
         </p>
+
+        <!-- Add New Product Button -->
+        <a href="{{ url('/products/create') }}"
+           class="inline-block mt-4 bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition">
+            + Add New Product
+        </a>
     </div>
 
     <!-- Product Grid -->
